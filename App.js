@@ -1,17 +1,19 @@
 import { StyleSheet, View, Text } from 'react-native';
 
 import Constants from 'expo-constants';
-//import Main from './src/components/Main';
-import Home from './src/Home';
+// import Main from './src/components/Main';
+import Main from './src/components folder/Main';
+// import Home from './src/Home';
 
 export default function App() {
 
   return (
     <View style ={[styles.root, styles.parent]}> 
-      <Text style = {styles.Child}>
+      {/* <Text style = {styles.Child}>
         Hello world
-      </Text>
-      <Home/>
+      </Text> */}
+      <Main />
+      {/* <Home/> */}
     </View>
   );
 }

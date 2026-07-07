@@ -1,5 +1,7 @@
 import Constants from 'expo-constants';
-import { Text, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+// import text from './text' 
+import Text from './text';
 
 const styles = StyleSheet.create({
   container: {
@@ -11,7 +13,18 @@ const styles = StyleSheet.create({
 const Main = () => {
   return (
     <View style={styles.container}>
-      <Text>Rate Repository Application</Text>
+      <Text textType = {'h1'}>
+        header one
+      </Text>
+      <Text textType = {'h2'}>
+        header one
+      </Text>
+      <Text textType = {'p'}>
+        Header one
+      </Text>
+      <Text style= {{color: "blue"}} >
+        Hello World
+      </Text>
     </View>
   );
 };
