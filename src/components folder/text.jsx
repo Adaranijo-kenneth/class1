@@ -1,36 +1,57 @@
-import {Text as NativeText, StyleSheet} from 'react-native';
-import theme from '../Themes/theme';
+import {Text as NativeText, style, StyleSheet} from 'react-native'
+import theme from '../Themes/theme'
 
-const Text = ({textType, style, ...props}) =>{
-    const textProperty = [
-        textType === "h1" && styles.headerOne,
-        textType === "h2" && styles.headerTwo,
-        textType === "p" && styles.text,
-        style
+function Text(props){
+    const textStyles= [
+        props.textType === "h1" && styles.headerOne,
+        props.textType === "h2" && styles.headerTwo,
+        props.textType === "h3" && styles.headerThree,
+        props.textType === "h4" && styles.headerFour,
+        props.textType === "h5" && styles.headerFive,
+        props.textType === "p" && styles.paragraph,
+        props.style
 
     ]
-    return <NativeText syle={textProperty} {...props} />
+    return <NativeText style= {textStyles} {...props}/>
 }
 
-const styles = StyleSheet.create({
-    text: {
-        color: theme.colors.primary,
-        fontSize: theme.fontSizes.paragraph,
-        fontWeight: theme.fontWeights.normal,
-        font: theme.fonts.main
-    },
-    headerTwo: { 
-        color: theme.colors.primary,
-        fontSize: theme.fontSizes.headingTwo,
-        fontWeight: theme.fontWeights.normal,
-        font: theme.fonts.main
-    },
-    headerOne: {
-        color: theme.colors.primary,
-        fontSize: theme.fontSizes.headingOne,
-        fontWeight: theme.fontWeights.normal,
-        font: theme.fonts.main
-    }
-}
-)
+const styles= StyleSheet.create({
+        headerOne: {
+            color: theme.colors.first,
+            fontSize: theme.fontsizes.fontOne,
+            font: theme.fonts.font,
+            fontWeight: theme.fontWeights.title,
+        },
+        headerTwo: {
+            color: theme.colors.second,
+            fontSize: theme.fontsizes.fontTwo,
+            font: theme.fonts.font,
+            fontWeight: theme.fontWeights.title,
+        },
+        headerThree: {
+            color: theme.colors.third,
+            fontSize: theme.fontsizes.fontThree,
+            font: theme.fonts.font,
+            fontWeight: theme.fontWeights.title,
+        },
+        headerFour: {
+            color: theme.colors.fourth,
+            fontSize: theme.fontsizes.fontFour,
+            font: theme.fonts.font,
+            fontWeight: theme.fontWeights.title,
+        },
+        headerFive: {
+            color: theme.colors.fifth,
+            fontSize: theme.fontsizes.fontFive,
+            font: theme.fonts.font,
+            fontWeight: theme.fontWeights.title,
+        },
+        Paragraph: {
+            color: theme.colors.fourth,
+            fontSize: theme.fontsizes.fontFive,
+            font: theme.fonts.font,
+            fontWeight: theme.fontWeights.paragraph,
+        },
+})
+
 export default Text;

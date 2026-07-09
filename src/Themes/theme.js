@@ -1,25 +1,25 @@
-// import { StyleSheet } from "react-native"
-
 const theme = {
-  colors: {
-    textPrimary: '#24292e',
-    textSecondary: '#586069',
-    primary: '#0366d6',
-  },
-  fontSizes: {
-    body: 14,
-    subheading: 16,
-    headingOne: 20,
-    headingTwo: 16,
-    paragraph: 10,
-  },
-  fonts: {
-    main: 'System',
-  },
-  fontWeights: {
-    normal: '400',
-    bold: '700',
-  },
-};
+    colors: {
+      first: 'red',
+      second: "yellow",
+      third: "#c55cae",
+      fourth: "blue",
+      fifth: "#15ab65"
+    },
+    fontsizes: {
+      fontOne: 19,
+      fontTwo: 12,
+      fontThree: 15,
+      fontFour: 17,
+      fontFive: 19,
+    },
+    fonts: {
+      font: "system"
+    },
+    fontWeights: {
+      title: "bold",
+      paragraph: "normal"
+    }
+}
 
 export default theme;

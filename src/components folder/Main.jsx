@@ -17,10 +17,16 @@ const Main = () => {
         header one
       </Text>
       <Text textType = {'h2'}>
-        header one
+        header Two
       </Text>
-      <Text textType = {'p'}>
-        Header one
+      <Text textType = {'h3'}>
+        Header Three
+      </Text>
+      <Text textType = {'h4'}>
+        Header Four
+      </Text>
+      <Text textType = {'h5'}>
+        Header Five
       </Text>
       <Text style= {{color: "blue"}} >
         Hello World
