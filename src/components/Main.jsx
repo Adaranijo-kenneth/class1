@@ -3,6 +3,7 @@ import { StyleSheet, View } from 'react-native';
 // import text from './text' 
 import Text from './text';
 
+
 const styles = StyleSheet.create({
   container: {
     marginTop: Constants.statusBarHeight,
